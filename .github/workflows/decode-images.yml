@@ -1,0 +1,21 @@
+name: decode-images
+on:
+  push:
+    branches: [main]
+    paths: ['images/*.b64']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 images
+        run: |
+          for f in images/*.b64; do base64 -d "$f" > "${f%.b64}"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet || git commit -m "Decode raster images"
+          git push
