@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="러프러프(LOVPLOVP) 여백(Yeobaek) 앱 개인정보처리방침 · Privacy Policy" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <title>여백 (Yeobaek) 개인정보처리방침 · Privacy Policy</title>
+  <style>    :root {
+      --bg: #f4f6f8; --surface: #ffffff; --ink: #191f28; --muted: #566273;
+      --blue: #2563eb; --wash: #eaf1ff; --line: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10151d; --surface: #1c2531; --ink: #f1f4f8; --muted: #b4bfcc;
+        --blue: #7faaff; --wash: #223047; --line: #2d3a4b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Inter", sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.72;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+    .brand { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--blue); }
+    .lang-toggle { display: inline-flex; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px; gap: 4px; }
+    .lang-btn { border: 0; background: transparent; color: var(--muted); font-weight: 700; font-size: 13px; padding: 8px 14px; border-radius: 9px; cursor: pointer; }
+    .lang-btn.active { background: var(--blue); color: #ffffff; }
+    .hero, .card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px; margin-bottom: 16px; }
+    .badge { display: inline-block; background: var(--wash); color: var(--blue); font-weight: 700; font-size: 12px; padding: 5px 11px; border-radius: 999px; margin-bottom: 12px; }
+    h1 { margin: 0 0 10px; font-size: 27px; line-height: 1.3; letter-spacing: -0.02em; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--ink); }
+    p, li { color: var(--muted); font-size: 15px; }
+    p { margin: 0 0 10px; } p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; } li { margin-bottom: 6px; }
+    .highlight { background: var(--wash); border-radius: 12px; padding: 14px 16px; color: var(--ink); font-size: 14px; margin-top: 10px; }
+    .nav-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 18px; }
+    .nav-card { display: block; text-decoration: none; background: var(--wash); color: var(--ink); padding: 18px 20px; border-radius: 14px; border: 1px solid var(--line); }
+    .nav-card strong { display: block; color: var(--blue); font-size: 16px; margin-bottom: 4px; }
+    .nav-card span { font-size: 13px; color: var(--muted); }
+    .hidden { display: none; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./"><span>여백</span> Yeobaek · 러프러프 LOVPLOVP</a>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <main id="content-ko">
+      <section class="hero">
+        <span class="badge">서버 0대 · 100% 기기 내 로컬 암호화</span>
+        <h1>개인정보처리방침</h1>
+        <p>개발사: 러프러프 (LOVPLOVP) · 앱명: 여백 (Yeobaek) · 시행일: 2026년 12월 1일</p>
+      </section>
+      <section class="card">
+        <h2>1. 개인정보 수집 여부 및 저장 위치</h2>
+        <p>러프러프(이하 "회사")는 <strong>여백(Yeobaek)</strong> 앱 운영을 위해 자체 백엔드 서버나 클라우드 저장소를 운영하지 않습니다.</p>
+        <ul>
+          <li>보관함의 사진, 영상, 문서, 메모, 일기, 루틴 기록, 암호 및 64자리 복구 코드는 오직 이용자 기기 내부에만 암호화되어 저장되며, 회사 서버로 전송·수집·열람되지 않습니다.</li>
+          <li>회원가입, 이메일·전화번호 수집, 위치 추적, 광고·행동 분석 SDK를 사용하지 않습니다.</li>
+        </ul>
+        <div class="highlight">핵심 원칙: 이용자의 사진·영상·암호·복구 코드는 단 1바이트도 회사 서버로 나가지 않습니다.</div>
+      </section>
+      <section class="card">
+        <h2>2. 배포판별 네트워크 및 제3자 SDK 사용 범위</h2>
+        <ul>
+          <li><strong>로컬 완전판 (Local Edition):</strong> 인터넷 권한 및 결제·광고·분석 SDK가 전혀 없는 완전 오프라인 빌드입니다.</li>
+          <li><strong>Google Play 배포판 (Play Edition):</strong> 일회성 평생 이용권(<code>yeobaek_pro_lifetime, yeobaek_max_lifetime</code>) 구매 및 기기 변경 시 구매 복원 확인을 위해 <strong>Google Play Billing Library</strong>를 사용합니다. 결제 검증 통신은 Google 개인정보처리방침의 적용을 받으며, 보관함 내 파일이나 암호는 결제 SDK로 전송되지 않습니다.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>3. 기기 권한 및 파일 접근 방식</h2>
+        <ul>
+          <li><strong>생체 인증 (<code>USE_BIOMETRIC</code>):</strong> 이용자가 직접 연결한 경우에만 Android Keystore 기반 잠금 해제 용도로 사용되며 생체 원본에 접근하지 않습니다.</li>
+          <li><strong>파일 선택 및 갤러리 공유 (Android SAF / Share Intent):</strong> 이용자가 직접 선택하거나 공유한 파일만 가져오거나 지정한 폴더로 내보내며, 전체 저장소를 무단 스캔하지 않습니다.</li>
+          <li><strong>로컬 암호화 및 복구 한계:</strong> AES-256-GCM 및 Argon2id로 기기 내부에서 암호화되므로, 암호와 64자리 복구 코드를 모두 분실한 경우 회사는 데이터를 복구할 수 없습니다.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>4. 데이터 보유 기간 및 파기</h2>
+        <p>회사는 외부 서버에 데이터를 보유하지 않습니다. 기기 내 데이터는 앱 내 영구 삭제, 안드로이드 설정의 앱 데이터 삭제, 또는 앱 제거 시 즉시 파기됩니다. 외부 폴더로 내보낸 평문 파일이나 암호화 백업(<code>.ybvault</code>)은 이용자가 직접 관리·삭제해야 합니다.</p>
+      </section>
+      <section class="card">
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>여백은 만 14세 미만(또는 거주 국가 법정 연령 미만) 아동의 개인정보를 수집하지 않으며, 서버 계정이나 개인정보 수집 기능을 제공하지 않습니다.</p>
+      </section>
+      <section class="card">
+        <h2>6. 문의처 및 정책 변경</h2>
+        <p>개인정보 보호 문의는 <strong>러프러프 고객지원 (<a href="mailto:loveproject7777@gmail.com"><code>loveproject7777@gmail.com</code></a>)</strong>으로 보내주시기 바랍니다.</p>
+      </section>
+    </main>
+
+    <main id="content-en" class="hidden">
+      <section class="hero">
+        <span class="badge">Zero Servers · 100% On-Device Encryption</span>
+        <h1>Privacy Policy</h1>
+        <p>Developer: LOVPLOVP (러프러프) · App: Yeobaek · Effective Date: December 1, 2026</p>
+      </section>
+      <section class="card">
+        <h2>1. Data Collection &amp; Storage Location</h2>
+        <p>LOVPLOVP operates <strong>zero backend servers</strong> and zero cloud storage for <strong>Yeobaek</strong>.</p>
+        <ul>
+          <li>All photos, videos, documents, notes, diaries, routine logs, passcodes, and recovery codes are encrypted strictly on your Android device and are never uploaded to LOVPLOVP.</li>
+          <li>We do not require accounts and do not include ad networks, location tracking, or behavioral analytics SDKs.</li>
+        </ul>
+        <div class="highlight">Core Principle: Not a single byte of your vault files or credentials ever leaves your device to our servers.</div>
+      </section>
+      <section class="card">
+        <h2>2. Network &amp; Third-Party SDKs</h2>
+        <ul>
+          <li><strong>Local Edition:</strong> Strictly offline build with no <code>INTERNET</code> permission and no third-party network SDKs.</li>
+          <li><strong>Google Play Edition:</strong> Uses <strong>Google Play Billing Library</strong> solely to process and restore the one-time lifetime purchase (<code>yeobaek_pro_lifetime, yeobaek_max_lifetime</code>) under Google’s Privacy Policy. Vault files and credentials are never sent to the billing SDK.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>3. Permissions &amp; File Access</h2>
+        <ul>
+          <li><strong>Biometrics (<code>USE_BIOMETRIC</code>):</strong> Optional unlock via Android Keystore; raw biometric data is never accessed.</li>
+          <li><strong>Storage Access Framework &amp; Share Intent:</strong> Only accesses files explicitly selected or shared by you.</li>
+          <li><strong>No Key Recovery:</strong> Because LOVPLOVP holds no keys, forgotten passcodes without a recovery code or backup cannot be recovered.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>4. Retention, Deletion &amp; Children’s Privacy</h2>
+        <p>No user data is retained on external servers. Deleting items, clearing app data, or uninstalling removes local encrypted data. Yeobaek does not knowingly collect personal data from children under 13 (or applicable local age).</p>
+      </section>
+      <section class="card">
+        <h2>5. Contact</h2>
+        <p>Questions about privacy? Contact <strong>LOVPLOVP Support (<a href="mailto:loveproject7777@gmail.com"><code>loveproject7777@gmail.com</code></a>)</strong>.</p>
+      </section>
+    </main>
+
+    <footer><p><a href="./" style="color:inherit;">러프러프 LOVPLOVP 홈</a> · <a href="terms.html" style="color:inherit;">이용약관 · Terms of Service</a></p><p>상호: 러프러프 (LOVPLOVP) · 대표: 이서완 · 사업자등록번호: 888-24-01555<br>주소: (08720) 서울특별시 관악구 봉천로13나길 6, 202호 · 연락처: 010-2812-8894 (카카오톡 문의 전용) · 이메일: <a href="mailto:loveproject7777@gmail.com" style="color:inherit;">loveproject7777@gmail.com</a></p><p>LOVPLOVP (러프러프) · Representative: LEE SEO WAN · Business Reg. No. 888-24-01555<br>202, 6 Bongcheon-ro 13na-gil, Gwanak-gu, Seoul 08720, Republic of Korea · KakaoTalk only: +82-10-2812-8894 · <a href="mailto:loveproject7777@gmail.com" style="color:inherit;">loveproject7777@gmail.com</a></p><p>© 2026 LOVPLOVP (러프러프)</p></footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      var isKo = lang === 'ko';
+      document.getElementById('content-ko').classList.toggle('hidden', !isKo);
+      document.getElementById('content-en').classList.toggle('hidden', isKo);
+      document.getElementById('btn-ko').classList.toggle('active', isKo);
+      document.getElementById('btn-en').classList.toggle('active', !isKo);
+      document.documentElement.lang = isKo ? 'ko' : 'en';
+    }
+    (function init() {
+      var userLang = (navigator.language || 'ko').toLowerCase();
+      if (!userLang.startsWith('ko')) setLang('en');
+    })();
+  </script>
+</body>
+</html>
